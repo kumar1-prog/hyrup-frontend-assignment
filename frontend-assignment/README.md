@@ -4,7 +4,9 @@ A modern, responsive and animated student career platform built using React.js. 
 
 ## Live demo
 
+production: https://frontend-assignment-q6oz8tliv-krishnas-projects-8c007da3.vercel.app
 
+alias link: https://frontend-assignment-flame-nine.vercel.app
 
 
 ## Project overview
@@ -66,18 +68,18 @@ missing assets were reacreated manually,all assets were optimized for perfomance
 ## Implementations
 
 The project includes multiple advanced frontend features:
-Responsive Design
-  Desktop
-  Tablet
-  Mobile
-  Flexible layouts using media queries
-  Dark Theme Support
-  Dark theme styling integrated with modern UI appearance.
-Performance Optimization
-  Optimized images
-  Lightweight animations
-  Efficient CSS
-  Minimal unused code
+Responsive Design:
+       - Desktop
+       - Tablet
+       - Mobile
+       - Flexible layouts using media queries
+       - Dark Theme Support
+       - Dark theme styling integrated with modern UI appearance.
+Performance Optimization:
+       - Optimized images
+       - Lightweight animations
+       -  Efficient CSS 
+       - Minimal unused code
 Component Architecture
   - Reusable components created:
   - Navbar
@@ -105,9 +107,9 @@ Scroll Behavior
   
   This project was developed manually without using any website clonig tools or automated scrappers.
 
-  AUTHOR
-  KRISHNA KUMAR G
-  Frontend Developer 
+  AUTHOR :
+  KRISHNA KUMAR G,
+  Frontend Developer,
   Hyrup recruitement Canditate.
 
   Thank you for reviewing this project.
